@@ -14,17 +14,17 @@ require (
 	github.com/bborbe/time v1.27.30
 	github.com/golang/glog v1.2.5
 	github.com/lib/pq v1.12.3
-	github.com/onsi/ginkgo/v2 v2.34.0
+	github.com/onsi/ginkgo/v2 v2.35.0
 	github.com/onsi/gomega v1.44.0
 )
 
 require (
 	github.com/Masterminds/semver/v3 v3.5.0 // indirect
-	github.com/bborbe/argument/v2 v2.13.13 // indirect
+	github.com/bborbe/argument/v2 v2.13.14 // indirect
 	github.com/bborbe/collection v1.21.9 // indirect
-	github.com/bborbe/http v1.28.1 // indirect
+	github.com/bborbe/http v1.28.2 // indirect
 	github.com/bborbe/kv v1.21.31 // indirect
-	github.com/bborbe/math v1.4.21 // indirect
+	github.com/bborbe/math v1.4.22 // indirect
 	github.com/bborbe/parse v1.12.9 // indirect
 	github.com/bborbe/validation v1.5.12 // indirect
 	github.com/beorn7/perks v1.0.1 // indirect
